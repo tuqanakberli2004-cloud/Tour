@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>AmazingTravel</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/myimages/mynewicon.png" rel="icon">
+  <link href="assets/myimages/mynewicon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+   <link href="https://fonts.google.com/specimen/Merienda?preview.size=20&categoryFilters=Appearance:%2FTheme%2FBrush" rel="stylesheet">
+   <link href="https://fonts.google.com/specimen/Metal+Mania?categoryFilters=Feeling:%2FExpressive%2FRugged" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Tour
+  * Template URL: https://bootstrapmade.com/tour-bootstrap-travel-website-template/
+  * Updated: Jul 01 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename">Journey</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home Page</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Our Blog</a></li>
+          <li class="dropdown"><a href="#"><span>More Pages</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="destination-details.html">Location Details</a></li>
+              <li><a href="tour-details.html">Tour Details</a></li>
+              <li><a href="booking.html">Booking</a></li>
+              <li><a href="testimonials.html">Testimonials</a></li>
+              <li><a href="faq.html">Frequently Asked Questions</a></li>
+              <li><a href="blog-details.html">Our Blog Details</a></li>
+              <li><a href="terms.html">Terms</a></li>
+              <li><a href="privacy.html">Privacy Security</a></li>
+              <li><a href="404.html">404</a></li>
+            </ul>
+            
+          </li>
+          <!-- <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Dropdown 1</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li> -->
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="destiantios.html">Get Started</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Travel Hero Section -->
+    <section id="travel-hero" class="travel-hero section dark-background">
+
+      <div class="hero-background">
+        <video autoplay="" muted="" loop="">
+          <source src="assets/myimages/travelvibe.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <div class="hero-text" data-aos="fade-up" data-aos-delay="100">
+              <h1 class="hero-title">Discover Your ever best Journey</h1>
+              <p class="hero-subtitle">
+              <div class="hero-buttons">
+                <a href="#" class="btn btn-primary me-3">Start Exploring</a>
+                <a href="#" class="btn btn-outline">Browse Tours</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="booking-form-wrapper" data-aos="fade-left" data-aos-delay="200">
+              <div class="booking-form">
+                <h3 class="form-title">Let Us Plan Your Adventure</h3>
+                <form action="" class="">
+                  <div class="form-group mb-3">
+                    <label for="destination">Destination</label>
+                    <select name="destination" id="destination" class="form-select" required="">
+                      <option value="">Choose your destination</option>
+                      <option value="europe">Europe</option>
+                      <option value="asia">Asia</option>
+                      <option value="america">America</option>
+                      <option value="africa">Africa</option>
+                      <option value="oceania">Oceania</option>
+                    </select>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group mb-3">
+                        <label for="checkin">Take-off Date</label>
+                        <input type="date" name="checkin" id="checkin" class="form-control" required="">
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group mb-3">
+                        <label for="checkout">Turn Date</label>
+                        <input type="date" name="checkout" id="checkout" class="form-control" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group mb-3">
+                        <label for="adults">Adults</label>
+                        <select name="adults" id="adults" class="form-select" required="">
+                          <option value="1">1 Adult</option>
+                          <option value="2">2 Adults</option>
+                          <option value="3">3 Adults</option>
+                          <option value="4">4+ Adults</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group mb-3">
+                        <label for="children">Children</label>
+                        <select name="children" id="children" class="form-select">
+                          <option value="0">No Children</option>
+                          <option value="1">1 Child</option>
+                          <option value="2">2 Children</option>
+                          <option value="3">3+ Children</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-group mb-3">
+                    <label for="tour-type">Tour Type</label>
+                    <select name="tour_type" id="tour-type" class="form-select" required="">
+                      <option value="">Select tour type</option>
+                      <option value="adventure">Adventure</option>
+                      <option value="cultural">Cultural & Historical</option>
+                      <option value="relaxation"> Leisure</option>
+                      <option value="family">Wellness & Spa</option>
+                      <option value="luxury"> Romantic</option>
+                    </select>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary w-100">Find Your Perfect Trip</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Travel Hero Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- About Us Content -->
+        <div class="row align-items-center mb-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="content">
+              <h3>Explore every part of the world</h3>
+              <p>Explore every part of the world. Discover hidden gems and unforgettable cultures in every corner. Let your journey lead you beyond borders and into wonder. Step into new adventures with every destination you choose. The world is full of stories—go out and live yours.</p>
+              <div class="stats-row">
+                <div class="stat-item">
+                  <span data-purecounter-start="0" data-purecounter-end="1200" data-purecounter-duration="2" class="purecounter">0</span>
+                  <div class="stat-label">Happy Travelers</div>
+                </div>
+                <div class="stat-item">
+                  <span data-purecounter-start="0" data-purecounter-end="85" data-purecounter-duration="2" class="purecounter">0</span>
+                  <div class="stat-label">Countries Covered</div>
+                </div>
+                <div class="stat-item">
+                  <span data-purecounter-start="0" data-purecounter-end="20" data-purecounter-duration="2" class="purecounter">0</span>
+                  <div class="stat-label">Years Experience</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="about-image">
+              <img src="assets/myimages/travel.jpg" alt="Travel Experience" class="img-fluid rounded-4">
+              <div class="experience-badge">
+                <div class="experience-number">20+</div>
+                <div class="experience-text">Years of Excellence</div>
+              </div>
+            </div>
+          </div>
+        </div><!-- End About Us Content -->
+
+        <!-- Why Choose Us -->
+        <div class="why-choose-section">
+          <div class="row justify-content-center">
+            <div class="col-lg-8 text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+              <h3>Why Choose Us for Your Next Adventure</h3>
+              <p>Expert guides. Unique experiences. 100% satisfaction. Your next adventure deserves the best — and that’s us.</p>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-people-fill"></i>
+                </div>
+                <h4>Native Advisor</h4>
+                <p>Guiding respectful engagement with native communities</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="feature-card">
+                <div class="feature-icon">
+                 <i class="bi bi-check-circle-fill"></i>
+                </div>
+                <h4>Trusted &amp; Secure</h4>
+                <p>Reliable, secure, and trusted by adventurers worldwide.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="feature-card">
+                <div class="feature-icon">
+                 <i class="bi bi-cash-coin"></i>
+                </div>
+                <h4>Afordable Prices</h4>
+                <p>Adventure awaits — at a price you can afford.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-clock-fill"></i>
+                </div>
+                <h4>24/7 customer support</h4>
+                <p>Wherever you are, whenever you need us — our support team is available 24/7.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-geo-fill"></i>
+                </div>
+                <h4>Worldwide Destinations</h4>
+                <p>Offering a Wide Range of Destinations Worldwide
+                Global Travel. Endless Possibilities.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="450">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-stars"></i>
+                </div>
+                <h4>Exclusive service</h4>
+                <p>From booking to arrival, our exclusive service ensures a smooth and unforgettable journey</p>
+              </div>
+            </div>
+          </div><!-- End Features Grid -->
+        </div><!-- End Why Choose Us -->
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- Featured Destinations Section -->
+    <section id="featured-destinations" class="featured-destinations section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Featured Destinations</h2>
+        <div><span>Check Our</span> <span class="description-title">Featured Destinations</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
+            <div class="featured-destination">
+              <div class="destination-overlay">
+                <img src="assets/myimages/mauritius.jpg" alt="Tropical Paradise" class="img-fluid">
+                <div class="destination-info">
+                  <span class="destination-tag">Best Choice</span>
+                  <h3>Tropical Paradise</h3>
+                  <p class="location"><i class="bi bi-geo-alt-fill"></i> Mauritius</p>
+                  <p class="description">Mauritius, an island nation in the Indian Ocean, is renowned as a paradise destination. It boasts stunning beaches, lush tropical landscapes, vibrant coral reefs, and a unique blend of cultures.</p>
+                  <div class="destination-meta">
+                    <div class="tours-count">
+                      <i class="bi bi-collection"></i>
+                      <span>22 Packages</span>
+                    </div>
+                    <div class="rating">
+                      <i class="bi bi-star-fill"></i>
+                      <span>4.9 (412)</span>
+                    </div>
+                  </div>
+                  <div class="price-info">
+                    <span class="starting-from">Starting from</span>
+                    <span class="amount">$2,150</span>
+                  </div>
+                  <a href="destination-details.html" class="explore-btn">
+                    <span>Explore Now</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="row g-3">
+
+              <div class="col-12" data-aos="fade-left" data-aos-delay="300">
+                <div class="compact-destination">
+                  <div class="destination-image">
+                    <img src="https://ignitetravelsolution.com/wp-content/uploads/2024/09/Tourist-Attractions-in-Kathmandu-Nepal--1024x682.jpg" alt="Mountain Adventure" class="img-fluid">
+                    <div class="badge-offer">Best Value</div>
+                  </div>
+                  <div class="destination-details">
+                    <h4>Mountain Adventure</h4>
+                    <p class="location"><i class="bi bi-geo-alt"></i> Nepal</p>
+                    <p class="brief">Breathtaking Himalayan peaks and ancient Buddhist temples create an unforgettable spiritual journey.</p>
+                    <div class="stats-row">
+                      <span class="tour-count"><i class="bi bi-calendar-check"></i> 16 Tours</span>
+                      <span class="rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                      <span class="price">from $1,420</span>
+                    </div>
+                    <a href="destination-details.html" class="quick-link">View Details <i class="bi bi-chevron-right"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12" data-aos="fade-left" data-aos-delay="400">
+                <div class="compact-destination">
+                  <div class="destination-image">
+                    <img src="https://treehouselodge.com/wp-content/uploads/2021/08/Peru-Weather.png" alt="Cultural Heritage" class="img-fluid">
+                  </div>
+                  <div class="destination-details">
+                    <h4>Cultural Heritage</h4>
+                    <p class="location"><i class="bi bi-geo-alt"></i> Peru</p>
+                    <p class="brief">Discover ancient civilizations, colorful markets, and archaeological wonders in the heart of South America.</p>
+                    <div class="stats-row">
+                      <span class="tour-count"><i class="bi bi-calendar-check"></i> 9 Expeditions</span>
+                      <span class="rating"><i class="bi bi-star-fill"></i> 4.7</span>
+                      <span class="price">from $980</span>
+                    </div>
+                    <a href="destination-details.html" class="quick-link">View Details <i class="bi bi-chevron-right"></i></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12" data-aos="fade-left" data-aos-delay="500">
+                <div class="compact-destination">
+                  <div class="destination-image">
+                    <img src="https://commonwealthchamber.com/wp-content/uploads/2021/07/kenya-1.jpg" alt="Safari Experience" class="img-fluid">
+                    <div class="badge-offer limited">Limited Spots</div>
+                  </div>
+                  <div class="destination-details">
+                    <h4>Safari Experience</h4>
+                    <p class="location"><i class="bi bi-geo-alt"></i> Kenya</p>
+                    <p class="brief">Witness the Big Five and experience the great migration in Africa's most spectacular wildlife reserves.</p>
+                    <div class="stats-row">
+                      <span class="tour-count"><i class="bi bi-calendar-check"></i> 11 Safaris</span>
+                      <span class="rating"><i class="bi bi-star-fill"></i> 4.9</span>
+                      <span class="price">from $2,750</span>
+                    </div>
+                    <a href="destination-details.html" class="quick-link">View Details <i class="bi bi-chevron-right"></i></a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Destinations Section -->
+
+    <!-- Featured Tours Section -->
+    <section id="featured-tours" class="featured-tours section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Featured Tours</h2>
+        <div><span>Check Our</span> <span class="description-title">Featured Tours</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="tour-image">
+                <img src="assets/myimages/navagia.webp" alt="Navagio Beach" class="img-fluid" loading="lazy">
+                <div class="tour-badge">Top Rated</div>
+                <div class="tour-price">$3,543</div>
+              </div>
+              <div class="tour-content">
+                <h4>Navagio Beach</h4>
+                <div class="tour-meta">
+                  <span class="duration"><i class="bi bi-clock"></i> 7 Days</span>
+                  <span class="group-size"><i class="bi bi-people"></i> Max 6</span>
+                  <span class="safety flag"><i class="bi bi-flag" style="color: green;"></i></span>
+                  
+                </div>
+                <p>Navagio Beach is located on the Ionian Sea and can only be reached by boat, offering a peaceful paradise of white sands and turquoise waters. The iconic shipwreck on the shore adds a unique and mysterious charm to the beach. </p>
+                <div class="tour-highlights">
+                  <span>Maldives</span>
+                  <span>Seychelles</span>
+                  <span>Bora Bora</span>
+                </div>
+                <div class="tour-action">
+                  <a href="booking.html" class="btn-book">Book Now</a>
+                  <div class="tour-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>4.8 (95)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="tour-card">
+              <div class="tour-image">
+                <img src="assets/myimages/lapland.webp" alt=" Lapland, Finlandiya" class="img-fluid" loading="lazy">
+                <div class="tour-badge limited">Only 4 Spots!</div>
+                <div class="tour-price">$8,700</div>
+              </div>
+              <div class="tour-content">
+                <h4> Lapland, Finlandiya</h4>
+                <div class="tour-meta">
+                  <span class="duration"><i class="bi bi-clock"></i> 10 Days</span>
+                  <span class="group-size"><i class="bi bi-people"></i> Max 8</span>
+                </div>
+                <p>Lapland is a land of snow-covered forests, frozen lakes, and tranquil nature. In winter, it's known for husky sled tours, northern lights, and unique igloo-style hotels. It offers both thrilling adventures and complete serenity, making it a perfect escape into Arctic wilderness.</p>
+                <div class="tour-highlights">
+                  <span>Greenland</span>
+                  <span>Iceland</span>
+                  <span>Finland</span>
+                </div>
+                <div class="tour-action">
+                  <a href="booking.html" class="btn-book">Book Now</a>
+                  <div class="tour-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i>
+                    <span>4.6 (55)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="tour-card">
+              <div class="tour-image">
+                <img src="assets/myimages/sahara.jpg" alt="Desert Safari" class="img-fluid" loading="lazy">
+                <div class="tour-badge new">Newly Added</div>
+                <div class="tour-price">$2,400</div>
+              </div>
+              <div class="tour-content">
+                <h4>Sahara Desert Discovery</h4>
+                <div class="tour-meta">
+                  <span class="duration"><i class="bi bi-clock"></i> 5 Days</span>
+                  <span class="group-size"><i class="bi bi-people"></i> Max 10</span>
+                </div>
+                <p>The Sahara Desert is the largest hot desert in the world, stretching across much of North Africa with vast sand dunes and rocky plateaus. Despite its harsh climate, it is home to unique wildlife and ancient cultures that have adapted to survive in this extreme environment.</p>
+                <div class="tour-highlights">
+                  <span>Morocco</span>
+                  <span>Egypt</span>
+                  <span>Dubai</span>
+                </div>
+                <div class="tour-action">
+                  <a href="booking.html" class="btn-book">Book Now</a>
+                  <div class="tour-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <span>4.9 (72)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="tour-image">
+                <img src="assets/myimages/Mediterranean.jpg" alt="Coastal Explorer" class="img-fluid" loading="lazy">
+                <div class="tour-badge">Popular Choice</div>
+                <div class="tour-price">$1,980</div>
+              </div>
+              <div class="tour-content">
+                <h4>Mediterranean Coastal Cruise</h4>
+                <div class="tour-meta">
+                  <span class="duration"><i class="bi bi-clock"></i> 9 Days</span>
+                  <span class="group-size"><i class="bi bi-people"></i> Max 15</span>
+                </div>
+                <p>Mediterranean Coastal Cruise is an unforgettable voyage along the coastline of the Mediterranean Sea. During this journey, you can explore ancient cities, beautiful beaches, and rich cultures. The warm weather, stunning views, and comfortable cruise experience make it perfect for both relaxation and adventure.</p>
+                <div class="tour-highlights">
+                  <span>Greece</span>
+                  <span>Croatia</span>
+                  <span>Italy</span>
+                </div>
+                <div class="tour-action">
+                  <a href="booking.html" class="btn-book">Book Now</a>
+                  <div class="tour-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star-half"></i>
+                    <span>4.7 (110)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="tour-card">
+              <div class="tour-image">
+                <img src="assets/img/travel/tour-6.webp" alt="Rainforest Trek" class="img-fluid" loading="lazy">
+                <div class="tour-badge cultural">Eco-Friendly</div>
+                <div class="tour-price">$2,650</div>
+              </div>
+              <div class="tour-content">
+                <h4>Amazon Rainforest Trek</h4>
+                <div class="tour-meta">
+                  <span class="duration"><i class="bi bi-clock"></i> 12 Days</span>
+                  <span class="group-size"><i class="bi bi-people"></i> Max 10</span>
+                </div>
+                <p>Amazon Rainforest Trek is an adventurous journey through the world’s largest tropical rainforest, full of vibrant wildlife and lush greenery. Trekking deep into the jungle, you’ll experience the sights and sounds of exotic plants, colorful birds, and unique animals while learning about indigenous cultures. It’s a perfect escape for nature lovers seeking excitement and discovery.</p>
+                <div class="tour-highlights">
+                  <span>Brazil</span>
+                  <span>Ecuador</span>
+                  <span>Peru</span>
+                </div>
+                <div class="tour-action">
+                  <a href="booking.html" class="btn-book">Book Now</a>
+                  <div class="tour-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <span>4.5 (88)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="tour-card">
+              <div class="tour-image">
+                <img src="assets/myimages/patagonia.jpg" alt="Patagonian Peaks" class="img-fluid" loading="lazy">
+                <div class="tour-badge adventure">Adventure Seekers</div>
+                <div class="tour-price">$3,950</div>
+              </div>
+              <div class="tour-content">
+                <h4>Patagonian Peaks &amp; Glaciers</h4>
+                <div class="tour-meta">
+                  <span class="duration"><i class="bi bi-clock"></i> 14 Days</span>
+                  <span class="group-size"><i class="bi bi-people"></i> Max 10</span>
+                </div>
+                <p>Patagonian Peaks & Glaciers offers a breathtaking adventure in the southernmost region of South America, known for its dramatic mountains and massive ice fields. Explore towering peaks, vast glaciers, and pristine wilderness while hiking through some of the world’s most stunning landscapes. It’s an ideal destination for outdoor enthusiasts and nature photographers.</p>
+                <div class="tour-highlights">
+                  <span>Argentina</span>
+                  <span>Chile</span>
+                  <span>Ushuaia</span>
+                </div>
+                <div class="tour-action">
+                  <a href="booking.html" class="btn-book">Book Now</a>
+                  <div class="tour-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>4.9 (60)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="500">
+          <a href="tours.html" class="btn-view-all">View All Tours</a>
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Tours Section -->
+
+    <!-- Testimonials Home Section -->
+    <section id="testimonials-home" class="testimonials-home section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials</h2>
+        <div><span>What Our Customers</span> <span class="description-title">Are Saying</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 1
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>The Finland tour was interesting, but the guide could have been more engaging. The hotel was comfortable, and the food was average.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/myimages/jjjjjj.jpg" class="testimonial-img" alt="">
+                <h3>Emily Johnson</h3>
+                <h4>Accountant</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>My trip to Dubai went even better than expected! The hotel was top-notch, and the staff was very polite.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/myimages/smithhhhh.png" class="testimonial-img" alt="">
+                <h3>Daniel Smith</h3>
+                <h4>İT specialist</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>The Cappadocia trip was beautiful, although some tours started late. The hot air balloon ride was incredible! I made wonderful memories.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/myimages/llllllll.jpeg" class="testimonial-img" alt="">
+                <h3>Olivia Brown</h3>
+                <h4>Store Owner</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>My trip to Rome went very well. The tours to historical sites were fascinating with the guide. I can definitely recommend it.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/myimages/jameswilson.webp" class="testimonial-img" alt="">
+                <h3> James Wilson</h3>
+                <h4>Freelancer</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>My vacation in the Maldives was amazing! Everything was well-planned – from the airport transfer to the hotel check-in. Excellent service.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/myimages/sofia.jpeg" class="testimonial-img" alt="">
+                <h3>Sophia Miller</h3>
+                <h4>Designer</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Home Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="hero-content" data-aos="zoom-in" data-aos-delay="200">
+          <div class="content-wrapper">
+            <div class="badge-wrapper">
+              <span class="promo-badge">Limited Time Offer</span>
+            </div>
+            <h2>Discover Your Next Adventure</h2>
+            <p>Unlock incredible destinations with our specially curated travel packages. From exotic beaches to mountain peaks, your perfect getaway awaits.</p>
+
+            <div class="action-section">
+              <div class="main-actions">
+                <a href="destinations.html" class="btn btn-explore">
+                  <i class="bi bi-airplane"></i>
+                  Explore Now
+                </a>
+                <a href="deals.html" class="btn btn-deals">
+                 <i class="bi bi-fire"></i>
+                  View Deals
+                </a>
+              </div>
+
+              <div class="quick-contact">
+                <span class="contact-label">Need help choosing?</span>
+                <a href="tel:+994602031214" class="contact-link">
+                  <i class="bi bi-telephone"></i>
+                  Call +994 60 203 12 14
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <video autoplay="" muted="" loop=""  width="1050" height="1050">
+          <source src="assets/myimages/7235865-hd_1920_1080_30fps.mp4" type="video/mp4">
+        </video>
+              </div>
+            </div>
+
+        <div class="newsletter-section" data-aos="fade-up" data-aos-delay="300">
+          <div class="newsletter-card">
+            <div class="newsletter-content">
+              <div class="newsletter-icon">
+                <i class="bi bi-envelope-heart"></i>
+              </div>
+              <div class="newsletter-text">
+                <h3>Stay in the Loop</h3>
+                <p>Get exclusive travel deals and destination guides delivered to your inbox</p>
+              </div>
+            </div>
+
+            <form class="php-email-form newsletter-form" action="forms/newsletter.php" method="post">
+              <div class="form-wrapper">
+                <input type="email" name="email" class="email-input" placeholder="Your email address" required="">
+                <button type="submit" class="subscribe-btn">
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Welcome aboard! Check your email for exclusive offers.</div>
+
+              <div class="trust-indicators">
+                <i class="bi bi-lock"></i>
+                <span>We protect your privacy. Unsubscribe anytime.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="benefits-showcase" data-aos="fade-up" data-aos-delay="400">
+          <div class="benefits-header">
+            <h3>Why Choose Our Adventures</h3>
+            <p>Experience the difference with our premium travel services</p>
+          </div>
+
+          <div class="benefits-grid">
+            <div class="benefit-card" data-aos="flip-left" data-aos-delay="450">
+              <div class="benefit-visual">
+                <div class="benefit-icon-wrap">
+                 <i class="bi bi-globe"></i>
+                </div>
+                <div class="benefit-pattern"></div>
+              </div>
+              <div class="benefit-content">
+                <h4>Handpicked Destinations</h4>
+                <p>Every location is carefully selected by our travel experts for authentic experiences</p>
+              </div>
+            </div>
+
+            <div class="benefit-card" data-aos="flip-left" data-aos-delay="500">
+              <div class="benefit-visual">
+                <div class="benefit-icon-wrap">
+                  <i class="bi bi-trophy"></i>
+                </div>
+                <div class="benefit-pattern"></div>
+              </div>
+              <div class="benefit-content">
+                <h4>Award-Winning Service</h4>
+                <p>Recognized for excellence with 5-star ratings and industry awards</p>
+              </div>
+            </div>
+
+            <div class="benefit-card" data-aos="flip-left" data-aos-delay="550">
+              <div class="benefit-visual">
+                <div class="benefit-icon-wrap">
+                  <i class="bi bi-suit-heart"></i>
+                </div>
+                <div class="benefit-pattern"></div>
+              </div>
+              <div class="benefit-content">
+                <h4>Personalized Care</h4>
+                <p>Tailored itineraries designed around your preferences and travel style</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative dark-background">
+
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-6">
+            <h4>Join Our Newsletter</h4>
+            <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="d-flex align-items-center">
+            <span class="sitename">AmazingTour</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Tabriz Hotel</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+994 60 203 12 14</span></p>
+            <p><strong>Email:</strong> <span>tuqanakberli2004@gmail.com</span></p>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="index.html">Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="about.html">About us</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="destinations.html">Destiantios</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="tours.html">Tour</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4>Follow Us</h4>
+          <p>Join us on an unforgettable journey and explore the world together!</p>
+          <div class="social-links d-flex">
+            <a href="https://twitter.com/lonelyplanet"><i class="bi bi-twitter"></i></a>
+            <a href="https://www.facebook.com/lonelyplanet/info/ "><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com/akbarliii6"><i class="bi bi-instagram"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=994602031214"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        <center>Designed by <a href="https://instagram.com/akbarliii6">Akbarliii6</a></center>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
